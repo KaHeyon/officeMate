@@ -25,7 +25,6 @@ public class LeaveController {
     private final LeaveService leaveService;
 
     // TODO(Security): 인증 구현 후 @CurrentUser로 변경
-    // TODO(Security): 인증 연동 후 로컬 전용 Profile 제거
 
     // 1. 휴가 신청
     @PostMapping
