@@ -8,7 +8,6 @@ import officemate.leave.dto.LeaveResponse;
 import officemate.leave.dto.LeaveBalanceResponse;
 import officemate.leave.service.LeaveService;
 
-import org.springframework.context.annotation.Profile;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
@@ -21,7 +20,6 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 @RequestMapping("/api/leaves")
 @RequiredArgsConstructor
-@Profile("local-leave-test")
 public class LeaveController {
 
     private final LeaveService leaveService;
